@@ -1,0 +1,16 @@
+[package]
+name = "sshtriage"
+version = "0.1.0"
+edition = "2021"
+description = "Triage sshd logs: brute force, password spraying and logins that followed them"
+license = "MIT"
+repository = "https://github.com/atobones/sshtriage"
+readme = "README.md"
+keywords = ["ssh", "security", "logs", "dfir", "detection"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+
+[profile.release]
+strip = true
+lto = true
